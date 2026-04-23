@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruits Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        h1 {
+            color: green;
+        }
+        .fruit {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            width: 200px;
+            box-shadow: 0 0 10px gray;
+        }
+        button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🍎 Fruits Website 🍌</h1>
+
+<div class="fruit">
+    <h2>Mango</h2>
+    <p>Sweet and juicy fruit</p>
+    <button onclick="buy('Mango')">Buy</button>
+</div>
+
+<div class="fruit">
+    <h2>Apple</h2>
+    <p>Healthy and fresh</p>
+    <button onclick="buy('Apple')">Buy</button>
+</div>
+
+<div class="fruit">
+    <h2>Banana</h2>
+    <p>Energy booster</p>
+    <button onclick="buy('Banana')">Buy</button>
+</div>
+
+<script>
+function buy(fruit) {
+    alert("You selected " + fruit);
+}
+</script>
+
+</body>
+</html>
